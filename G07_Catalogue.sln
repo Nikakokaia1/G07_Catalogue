@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.36105.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G07_Catalogue", "G07_Catalogue\G07_Catalogue.csproj", "{8255722A-3A6A-486D-B7E9-B83A7A777E6C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Catalogue.Data.Reader", "Catalogue.Data.Reader\Catalogue.Data.Reader.csproj", "{23119301-8912-4A8B-AACD-1D4AF46166D3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Catalogue.Shared", "Catalogue.Shared\Catalogue.Shared.csproj", "{48930626-BC5C-4172-8F82-40139B75AFC3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Catalogue.Database.Importer", "Catalogue.Database.Importer\Catalogue.Database.Importer.csproj", "{8F8706EB-FEEC-48B4-A578-D3BEF07EF20F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatabaseHelper.Shared", "Catalogue.External\DatabaseHelper\DatabaseHelper.Shared\DatabaseHelper.Shared.csproj", "{C61C51CF-48B8-6DAA-FC26-D1982F8E4E0B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatabaseHelper.SqlServer", "Catalogue.External\DatabaseHelper\DatabaseHelper.SqlServer\DatabaseHelper.SqlServer.csproj", "{CEA04A3D-9E70-AD94-57F4-E2795332F7CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8255722A-3A6A-486D-B7E9-B83A7A777E6C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8255722A-3A6A-486D-B7E9-B83A7A777E6C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8255722A-3A6A-486D-B7E9-B83A7A777E6C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8255722A-3A6A-486D-B7E9-B83A7A777E6C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{23119301-8912-4A8B-AACD-1D4AF46166D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23119301-8912-4A8B-AACD-1D4AF46166D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23119301-8912-4A8B-AACD-1D4AF46166D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23119301-8912-4A8B-AACD-1D4AF46166D3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{48930626-BC5C-4172-8F82-40139B75AFC3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{48930626-BC5C-4172-8F82-40139B75AFC3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{48930626-BC5C-4172-8F82-40139B75AFC3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{48930626-BC5C-4172-8F82-40139B75AFC3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F8706EB-FEEC-48B4-A578-D3BEF07EF20F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F8706EB-FEEC-48B4-A578-D3BEF07EF20F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F8706EB-FEEC-48B4-A578-D3BEF07EF20F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F8706EB-FEEC-48B4-A578-D3BEF07EF20F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C61C51CF-48B8-6DAA-FC26-D1982F8E4E0B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C61C51CF-48B8-6DAA-FC26-D1982F8E4E0B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C61C51CF-48B8-6DAA-FC26-D1982F8E4E0B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C61C51CF-48B8-6DAA-FC26-D1982F8E4E0B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CEA04A3D-9E70-AD94-57F4-E2795332F7CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CEA04A3D-9E70-AD94-57F4-E2795332F7CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CEA04A3D-9E70-AD94-57F4-E2795332F7CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CEA04A3D-9E70-AD94-57F4-E2795332F7CB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CB38ACF0-4469-4F11-8D96-0859D28D383B}
+	EndGlobalSection
+EndGlobal
